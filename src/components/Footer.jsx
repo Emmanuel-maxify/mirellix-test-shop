@@ -14,6 +14,7 @@ export default function Footer() {
         Kasa Living is a fictional test shop built by <strong>Mirellix Digital Studio</strong> to demonstrate
         full e-commerce functionality. Sample products, simulated payments, no real orders.
       </p>
+      <p className="foot-line">Created by <a href="https://mirellix.vercel.app">Mirellix</a></p>
     </footer>
   )
 }
